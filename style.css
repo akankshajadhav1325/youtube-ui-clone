@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #202020;
+  color: white;
+}
+
+.search-bar {
+  width: 40%;
+  padding: 5px;
+}
+
+/* Layout */
+.container {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #111;
+  color: white;
+  height: 100vh;
+  padding: 10px;
+}
+
+/* Video Grid */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 15px;
+  width: 100%;
+}
+
+.video-card {
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.thumbnail {
+  height: 120px;
+  background: #ccc;
+  margin-bottom: 10px;
+}
